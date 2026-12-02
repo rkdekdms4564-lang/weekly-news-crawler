@@ -1,71 +1,71 @@
-[11월 30일(월) 주요 이슈]
+[12월 3일(목) 주요 이슈]
 
 ☑️ 자사 및 계열사 이슈
 
-1️⃣ 카카오게임즈, 미투온 인수 완료…글로벌 시장 확장 본격화
-https://news.google.com/rss/articles/CBMia0FVX3lxTFBkajZ0WmhFZGlYbHhaWHBUekhTOFJ0ZEd0NXVOd3ZJaG9JalRzZlpaVWhmd0tLS0N2c1hfeGZOT3FXaW5GOFNwZkhvZHJ5S0prU1VTOC1felZTWnc5NUhMNHp5V1QtempnaFY00gFvQVVfeXFMT0htYmJRZEhYajlZeHVQMHkxYWFMeFZqOXY2cUVJS3M4V3dJbEtwQjMwT2NyUXVFR1Y1djNrckZhTndjQUZkOXptR0dWNnRfMVlpVE1FZTVSWXRoTGxwbkpfS1h6MklTbDd2bmhJOHJZ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(한스경제)
+1️⃣ 카카오브이엑스, 개인정보 유출···소셜로그인 ID·카드 승인번호 포함
+https://news.google.com/rss/articles/CBMia0FVX3lxTFBRVFFTb0RscXBDU2h4anZQZV9LNUMyMkN6My1RYmQwREkzX1NPUDNTVjA4Sl8tdllyRU5iOVBwUVRhMGdFZ3laSkVOVGt0b0pqRW9HU1pPbXFwUjJ5N1ZpTHdTX3dEY0h3NnFn?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(내외경제TV)
 
 
-2️⃣ 유튜브 보험광고 첫 제재…상담 전화번호·카카오톡 안내도 '광고'
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rVTlFWmllVzgyY0xfSFJWaTlvVFBSbHF1anNzSGlxSzdYUUtMVFhOU3BCNm9waENsZ041SGVPYW9aLXI5QXczOWhZSDVybi1ia0ZoQ2Z0Qm5fLVNDTWZ2VQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(뉴스1)
+2️⃣ 카카오 자회사 링키지랩, '장애인고용 우수사업주' 선정
+https://news.google.com/rss/articles/CBMic0FVX3lxTFBRSHhYNS1EMXVrV3FsekNUZkpNeERmb193ZHc3OFlVRDVZTDZCOVMzQVJRcWFDUEZfenExbUFVTXBfNm8wbG9qZjVJazZFTWg5Xy1idkF6cDFrZlpxbGhucXo2RUx1SnhQVXB5a0dkX1U1SzjSAXdBVV95cUxOSjlyOHdBMG5GR1BOU09OVVRnRUdnczBmWUY2ajliU0VfVy1tU24wejZKUW9lSFhLUHBTcFlyR3VRMzlnLVhZVmprdVg5TG5hTEFIT0Q0S2g0amUyVDNoMFJ6MUtGLU1jUWtUVjJnX2RxSUxkNEhLUQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(핀포인트뉴스)
 
 
-3️⃣ 구리값 오르자 데이터센터 자재 납품단가 즉각 조정…카카오, ‘하도급대금 연동 우수기업’ 공정위원장 표창
-https://news.google.com/rss/articles/CBMicEFVX3lxTE1hMEstemFmY2s3T1FiaVlBaVZwX2I2M1YwMnY1aGpSNWktUEUzbjZJcE1qcFotV1QtQnJDM0p3Vi1jVmNXVElWbEVBa1F6al93cmdLVkNobW9NVjdCeWlfb0NIVWN1cjBUd1F3UENlOEjSAXRBVV95cUxQRzE2aEdhZThZaTQ0M2ZGQWJYMU80RHNza1dlWnB4NEtjdE9VcHhvSkNoYkZoSzFUSC1kRS1mcElxRUtyWXU1Wmhsc3BST3VETjVSeG0tSDlIQ2tOQ2VtbVpncHJUWmtUeWdobGlqaTN4NHVUdw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(더페어)
+3️⃣ 공들여 인수한 SM, 이제는 투자 성과 보여줄 때 [카카오, 잃어버린 3년]③
+https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyUlVNVnRqV2U4NXFwSXJjLXZJQ0d2bnBZUHdLOE5xRExZUTE2cnE2RXdIal9tbUNrS2NkSDNDSkxPSmkzRHRDZHdNQUhQcTc3b0hnZnpMdzlRQTktZzN5S1ZEdU0?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(디지털데일리)
 
 
 ☑️ 정부/국회
 
-1️⃣ KT스카이라이프, 정부 개인정보 관리 부실 제재 16일 만에 고객정보 7만여건 유출
-https://news.google.com/rss/articles/CBMiugJBVV95cUxNdXZPakI4N0Yza3VDUzRIeE5KYVo1ME1JMjY5Zm9ZcDBVRmdFdlluaTUtS3Z4XzZEX2Y3LU51UkJhTGwxVW41azNnQTdqRFZQOHpNLTh1QVZZSnlIQWRxM2cxbWJXdlU1N1R4bWg3N1o0cnFsM3oxMDVjWld3SUlrZVJONVNwZDZHUlNNZGMxbHFfampjSVV4TElmc1QzclZmQXZ4X2d5eGV6S2tab2IxSXhURzRTb09TWldLSVVNNmIzMFhVT1Nzc3Q3TzhfVy1kaWZTWHVNM2VzYTdvcDdNTFlSQXNRZVpNZm4wcVZGejdoUXhGaHA5M1VuYlAyM2RBWllQWG5FSG9qMWNjUDlrTFN0ejB2N21CZm80SDFUNzVuMG1nMnFEY293QVpNWmllNEI1WlpURmJoZw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(뉴스필드)
+1️⃣ 정부, 글로벌 AI 협력 전담조직 출범…해외시장 공략 강화 노린다
+https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsSzJhaEdpcWxFMUEzQlNoTnRNZTBiRkVJWFE3U2hfS0xUby1TN0VXTk5Lc0tJeDhUNk9BTGotV25oZlFBZlZVTE44NEU1UQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(매일경제)
 
 
-2️⃣ [이슈&논란] 백악관 "쿠팡 과징금은 약속 위반" 한국 정부 비판…관세 15%는 막았지만 불씨는 '배달앱'
-https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RUHdvMHZzdmFwa3dJaTVraTlsQ2pTQUIxNzhGYXk0Y0F5SjVoUGR5Sm5zemFIQUhRd09kRklEaXdFSzZqeHlmYktsTVR0ZFVJcGVzeDlpZ0dubTg3Ym14dg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(뉴스스페이스)
+2️⃣ 경찰, '국회 청문회 위증' 의혹 관련 전 쿠팡 임원 참고인 조사
+https://news.google.com/rss/articles/CBMid0FVX3lxTFB5WWV1c09FMFZXUmNtZ1J3T1ZMMzFQUm4wdDBaYzJidkxkX0NZNWpHOE83UHg0U0h5YWxySmFNUEdiaWsyWENQWklFUGFxSDZad2VzSjJJbUpyT05CT2swZ0dTN0J5WGd3RWdQdG5wUjlwY2pnQnBr0gF3QVVfeXFMUHlZZXVzT0UwVldSY21nUndPVkwzMVBSbjB0MFpjMmJ2TGRfQ1k1akc4TzdQeDRTSHlhbHJKYU1QR2JpazJYQ1BaSUVQYXFINlp3ZXNKMkltSnJPTkJPazBnR1M3QnlYZ3dFZ1B0bnBSOXBjamdCcGs?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(MBC 뉴스)
 
 
-3️⃣ “AI 된다더니 2년 뒤 출시”…애플, 3조3527억원 기만광고 혐의로 공정위 제재 기로
-https://news.google.com/rss/articles/CBMibEFVX3lxTE1LUDAwM2ZhWlhudU9OQVFiRktLNk00bmdRT0MyWklpU3NBVnBuRzc5VEtDQXBGRkNERW9RMExiQXloVTU0SkFxcXU1U09zZ01Ya0lxcERDQUZCbmFURElKaWtWUGVGbHBfRG53bg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(뉴시안)
+3️⃣ 공정위, ‘농협 하나로마트’ 대규모유통업법 위반 과징금 42.3억 부과
+https://news.google.com/rss/articles/CBMiakFVX3lxTFBUYkxNVmkxcTNaYTM5SXRXM0JfSVl2V1RXOVJKQmdhVm5lcm8zZFF6akE4d1dvUThodFZqWW96bkoxUmQxeFJJeGRRZmFVQ0theDVGZU94bFM2c1ExbUJnTXdiLVBZVFZvNWc?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(Daily NTN)
 
 
-4️⃣ 원화 스테이블코인 도입 추진…금융위 디지털자산법안 공개 : 가상화폐
-https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3Um5mSjFFU3VMN1NycHZObXJZRy1sZTRMcGc0Y19qRXdOMjZuNFhDd25XS2pPUWRndjQ2SktpODBDVm1iVmRvU1BZQQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(재경일보)
+4️⃣ 한국 정부 적용 확대해 해외 가상자산 송금 정보 한국은행 보고
+https://news.google.com/rss/articles/CBMiREFVX3lxTE5GWEtLQXk4bG5UeDliOU5xcHU4Ty1nSHFXSE81T1M0NndKRWlzeDRYTEZXcmllekRsYUhJanlvTHV1c1dn?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(Holder.io)
 
 
-5️⃣ 디지털자산법 정부안 발의… 가상자산 거래소 대주주 지분 20% 제한·원화 스테이블코인 기준 윤곽
-https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OQWwxTlphZENwYXpTdW84ck1BTFNGVEZ5LWRmYVp3aFg1SlNZMXUtRnZfbF8zZFpvcFdtd3FvZEUyZzA2dnlFTXFSODgxZnBoVGFtWURWNW1sRGJWUWVPWUYxVWVrY1Rh?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(https://www.2news.co.kr/)
+5️⃣ 디지털자산기본법 정부안 공개, 무엇이 달라질까?
+https://news.google.com/rss/articles/CBMivAFBVV95cUxPc1B4MDltc1VhTlc3aV9hSjh2dXpldUZDbDB0cDFVWWttdTZqTlIzX00tUHV0Z0dtQUZMcVNOcWo2bzVXR1BqX2UyMDktUEJ1eVFaejYzenJjblNEcVlVc012cWtrdWRlWmZXOW9IWlpZcExnVFJVMVFSNnZ5dHZGTXM5U1B6QTVoc0xSSnhnSklEYlhsX1h0cHAzaFotU1huQm9yWjRTdmVhbGVhS1lBLXZsb1JDN0JsNFFsTw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(데일리바이트(DAILY BYTE))
 
 
 ☑️ 경쟁사/해외이슈
 
-1️⃣ 엔비디아, 동남아 서버 출하 보류…피치 "AI 투자 둔화" 경고 : 네이버 블로그
-https://news.google.com/rss/articles/CBMijwFBVV95cUxNVGY2SXBFNUktQm0td2JNSTR1SUxwQV9EaXhXeGk5R1hvbXZSeUJ6Y1lwOFJPTXVTSUp3U3M1LVhiVlNGZnpOYjgwWElMcWEwWG5ra1dRdEYwZjNjYW9RMTBuWlFCdjkxeFJsVWFRT3dyeS1hZmRUbktTV28wSUFYeDNPcVVYTkcwY0E2cmdZQQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(Naver Blog)
+1️⃣ '네이버 참여' 엔비디아 차세대 AI '네모트론4'…내년 초 공개
+https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3R4WXFlaTZyYkR6bm1HMUM0T1lvR3BxR0xldDVnNHR0OTFFUFZfbDZicUJ5WEx0VXY3QWxPVjN5RDRtQUY4cGx3c29wOUtmd2E1T28zdTlSbHZNaDJ0a3RDM3RfTFZlQVA2OGhYU3Mwc0tERDJib2EyMUw5djFQdw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(이데일리)
 
 
-2️⃣ 네이버, AI 팩토리 구축 속도…수익성도 잡을까
-https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxWWtrZnA5ZjU3UjcyOHBYOFYyVnN5LVBiUG5uTUNUTEQzQlZEcHpkWklRNkV0WDRoUzdCM0lpd3Z1LTR4OHI3d3oxbklkQ0phdnFpeEV0M2h4QQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(한국경제)
+2️⃣ AI 팩토리 앞세운 네이버, 서울대 공대 문 두드린 까닭은
+https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1VLNzNMZktkdk4zTHZOaWRRVVBLN0tVUmI1ZmQ5d3E0VGx2ZDdNbktwWDFVZTRueE0tVlpXZkdKV2RESjRlVzRjNXlzLU1ZVUl3eDBvYXFZXzdSdmx6TVoxMUVXYlRFUWJRRC1Hc3FzbGpscEhGQ1FIYjFOYlM3NDRxQ0XSAZgBQVVfeXFMTndQOHFBWURBdXdwVlZZQV9UdlhBbzFfSVZYamNuRUtlV2pwQmU3MzdjQnVkRGk1YmZRU0pkOXZUemZWTDN4LTVDcURqdUE1LV92NmpWaWlkTXVZRDluZ0g0Rk9Sc2NYSTRTMDFFYUdUUnNxYXp6dWhfV2RjSnFnRHd0TWJwSUh1dEV1T050YnJlZndWclpPdGw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(Chosunbiz)
 
 
-3️⃣ 네이버클라우드, 해군 해양정보에 AI 접목…작전 지원·수색 AX
-https://news.google.com/rss/articles/CBMiW0FVX3lxTE14T01saEt1eFhjTU5lWDhpT0RnTVpEWVQ4Sm1tZEpuem5wcVNvbFlKb1ZnMlpzN3NRUDNOQUpIalM2OGtvM1QyX3ZLc21lV1VTMk50YUhiTHM2RnPSAWBBVV95cUxQTGF0N1RnY29RNnpORmZWY05FRGNnZDczZjM1REd0ZzRLbVU2bFR1THNmM1JsaHNhaXQwbFFYR3hsSU1FTFpTbmd6STQtMlc0ZldKS3hxYWE2SlJxZHpIeGQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+3️⃣ 네이버클라우드 "내년 7월 700B급 보안특화 AI 모델 출시"
+https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvYUhZUnhfdVFsOUkyejQ5ODEwNkN4SlRpeDZSMmdMb0lZclNJbFVYZUFDUXRyQTVTQUMyN0kyQjNPTk1RbTRxek05TGc1ekxSb2JxMWdsLWJUaGNQZzV6d9IBYEFVX3lxTFBvYUhZUnhfdVFsOUkyejQ5ODEwNkN4SlRpeDZSMmdMb0lZclNJbFVYZUFDUXRyQTVTQUMyN0kyQjNPTk1RbTRxek05TGc1ekxSb2JxMWdsLWJUaGNQZzV6dw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
 (연합뉴스)
 
 
-4️⃣ 네이버, 해군 AX 토대 다진다..해군·한남대 AX 추진 제휴
-https://news.google.com/rss/articles/CBMiakFVX3lxTE5fMEhQQk1GanVjeDdqaTJiMzkzWTBLZ3dKTWg4S1lhaXZBaUNQMjBJRXVzc1k1Ti0zRzBWbGhUV2tTcUNqLWc4Q3oyQnk3cFhHSEtTbm1xVVp0WVhXd2IwcjQwTFdNeTNXanc?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(AI타임스)
+4️⃣ 네이버, '보안 독파모' 개발 속도…공격·방어 AI 성능 높인다
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0RXFPMFBNcXZOSl9QLV9GS05rSHZOVU5vVXlUWVFzMnUwU3ItazZzWFNYaXBQVlZfZGp6SUoyTmRxV0VGSXFXR0JQd1g0VFl5XzNlWHpYM1JFWEF6alhMM3lIaWxUU1k?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(뉴스1)
 
 
-5️⃣ KT·SKT 연말 인사, 보안 책임과 실적이 변수…LG유플은 승진 중심
-https://news.google.com/rss/articles/CBMib0FVX3lxTE4ta2JoT3dFanFlcG5xQ2hlMGJpNXVzbjJvekpVYlVKc01KdUpOOTFKbUpGZXdzcFNfR3lkc0ZCcWt3UGIwbTdocU40bkJyaXlMMnRmQVA2dUQ3S253VVEtalgyWlRVVVE4R3lIX203VdIBc0FVX3lxTE04NUdwTk5janlXSkhfVy11cGhfeGlJeGFGNWpRR3J0aXRSVjNtaUdSOVJXVnlJTjhUdUNVM3hUYVlDOF9RLTdKVVcyckR2QVFzc3RjbmtZc1hRUy10aEdJX3pFSTF5V05PYjFmLUlDN3RoSWs?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
-(뉴스웍스)
+5️⃣ AI 해킹 시대, 방패도 AI로…AWA·오픈AI 보안 동맹(종합)
+https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGdwb3M1enFNOVNxYXBMaXB6a2xwX01IMi1UdVU0Q2pFYlc3N2VHNVE0WGpwNk5MbWFnXzhyWTZBVk5kV1RMZ3RDcWl3TjAyaGpHa0Z1X1JJTVUwWDJsaExzZGNlQWNtWUFyRHVjMmVnRUJwcDdWZ2w4dm55WXo3Ng?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(이데일리)
