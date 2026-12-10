@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10 21:55",
+  "header": "[12월 10일(목) 주요 이슈]",
+  "category_order": [
+    "자사 및 계열사 이슈",
+    "정부/국회",
+    "경쟁사/해외이슈",
+    "산업동향"
+  ],
+  "categories": {
+    "자사 및 계열사 이슈": [
+      {
+        "title": "대법, '바람픽쳐스 고가 인수' 김성수 전 카카오엔터 대표 무죄 확정",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvM3lvOVRuNTViWUpkS2RiMXpMNnAwUVpoM1VCVW9rNk1ib3FUaGROcFVSTjZpY1RXcTQyZ0dSbFo4S0Y1MEpmcUVvdmZyN2FQQVVyNWcwcnNoNVJtV1owN0J2RUN5Y1RDWXhyYtIBbEFVX3lxTFBvM3lvOVRuNTViWUpkS2RiMXpMNnAwUVpoM1VCVW9rNk1ib3FUaGROcFVSTjZpY1RXcTQyZ0dSbFo4S0Y1MEpmcUVvdmZyN2FQQVVyNWcwcnNoNVJtV1owN0J2RUN5Y1RDWXhyYg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "블로터",
+        "summary": ""
+      },
+      {
+        "title": "카카오노조, 오늘 하루 파업…노사, 성과급-고용안정 평행선｜퍼가기",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcVBUN0I5RVlCaWs4dnhwc2dqMlZjSWNjdmMtWlFaSWtqR2NaUHpYUEF2LXNRdnNKeGNhOVB3cUpNN2IzSlVadzRrU2V0ek4xT3ZmRmNPaUdkRnY1ZVAtNEF2cUZaNmlwYzdiaExFeXl5d1F1R0dzWlBVajdQS3hTTg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "동아일보",
+        "summary": ""
+      },
+      {
+        "title": "[카카오게임즈 리스크] 최대주주 담보계약 확대… 개발 자회사 추가 매수 부담",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rVDZVWFlGR0ROd0N2RWxFRFNDRVVzLWRGYjRjSTFfeHdZbmxnS3FaMldkV3FVdXZKUUFGNUR5TDdNNVlYZEhnMHZyYVNia3F5bmRmUE5SRHR3SnlsbjhnYlVxamNMZVRoSlRrVEhiLVPSAXRBVV95cUxQcTdvdEMzamZzZTZMd0pHeF9wMjBid0FYOFJHV21oUndCaWItVzRFa284WGg3QVBkX0VtV3hjTEc5U25FVE5UQVNWeEFXZTl0Z3daVGhOWENlbWJhU2swWVZ0NXNWQkE0SEJNX2NXbnBfOTdWWQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "뉴스클레임",
+        "summary": ""
+      }
+    ],
+    "정부/국회": [
+      {
+        "title": "서울시교육청·서울경찰청·서울시여성가족재단, 학교 딥페이크 범죄 예방교육 공동 추진 '청소년 디지털 안전망 강화'",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KMjVWWnhSY1paYXlVakNaeTMtdE1kUmFhZE1nRmhOSmRudjlrUVAtTFp5TzFoX1FUTjJrenRjcjBVTkNac29EMERNVGU3RDVHQy1Kc0kyY1EzSXA4Ujd5WmlXU0Ytc3kwdE9DeHZ6UkE?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "한국강사신문",
+        "summary": ""
+      },
+      {
+        "title": "AI기본법 과태료 유예 내년 1월 종료…정부, 연장 여부 아직 결론 못 내",
+        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95eHRLWC0yMnpTLVNNa09weXRTTlpYeXpvWVNxUzBrZm9SMllETkFVWkJJU1RZa2wxZEU4YzZMVHVWdmJRcXk2NlZfRG0taGkwclU0?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "패트론타임스",
+        "summary": ""
+      },
+      {
+        "title": "해킹 취약점 발견되면 서비스 중단…금융위, PG·온투업 보안규제 강화",
+        "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPVVRZNi0yb21FNzhiVzZKSWk2Qms1bERORmF3M0N1YlJ0N242TFpBcERZZ1lZUjJtQWplVnMzTXZyUnkxZ25LQzVBWmRQeUNvNlhXSHMzVktlMjFZX2tFWVlSa0h6VU1tRWJ4WVZ6aWlESXAtYm5YNkRsQ1R6dWhfcGdzajk0Z09YVFFlVUZiWm5zUHVfRHBwOV9NRE5mcnRSUURHU3dKWmtYSk9Bb0ZzR1hrb3kxLVNkUU1pTjBQb3hMODkwY2VJUlFsSXFXenFnTkZvQ0tXdGkxRTZYLUVfSm4yekxxTjNKZjFHakI1Sm5HclMxRGFWSGdXTmwweXZtZ3NHR2J2bm5kajYydWRUYngtVi1uVzgtWWdyTjhtS0hxams?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "데일리안",
+        "summary": ""
+      },
+      {
+        "title": "손잡은 ‘국회AI미래전환·국가AI전략위’… ‘AI 3강’ 위한 전력·데이터·보안 입법 본격화",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vNGdJZmV3UEsxSFRCcElub2Zxb1lhcGZhbW5XQXNsbjlIV1h4cmh6dzdnRHJxX1F2eXVNWkFkYU44NjdRVlcxNEFKSHMzZw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "www.dt.co.kr",
+        "summary": ""
+      },
+      {
+        "title": "정부, LG 계열사 침해 사고 민관합동조사단 구성…클라우드 전문가 투입",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xXzVja2pXWmtMSWEyV1EzVm5vczR2UDZSMGRYVW9xQlltWkZmUWNNb2xFdl9FVmN1YWEwTWNvc2ZSUUNDRURmRUhLZGF5dFBPRmp1Qk5PMlM4WjNONU5YStIBeEFVX3lxTFAwTW1yWWstOUNMNE1LLXpHYzdBZjhVdVhHYldWeUZZbUJ3R2tCTDhOOUlTb2VFZDRMNEdVYjRsbkJnbFdOMW16X19kTXJoZ00zOWdoV0d2MDZXTjBscWJDYlFSeUlkczFOQ05Kd2NLUVhfV0poWmo1Vg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "뉴시스",
+        "summary": ""
+      }
+    ],
+    "경쟁사/해외이슈": [
+      {
+        "title": "SKT·노키아·엔비디아, 디지털 트윈 기반 6G 기술 개발 협력",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NN2FuREVHQk5FUVRGTExTVkhVUnIwMFp1cHRybEtUY2xfcVBFSWFyaGpEQjhfdk5iMEJQUFhfd3didnFSOXJpeEZDOE80T1hZU19ZczVtRElSYkhjcUZlNmROdXRSUQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "디일렉",
+        "summary": ""
+      },
+      {
+        "title": "이해진, 네이버 임원진 모아 전략 논의…“AI 팩토리·해외사업 집중”",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5KV3FNYk91Mm1HaER6RXdFcDhsYTVMSnFtelhIcnZNWXhpVDNRSzBud2p2eVJmOG0xZm1FY0RpZXMtRy16em1xYVhIYnVrcU9QSVNjWll5OA?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "헤럴드경제",
+        "summary": ""
+      },
+      {
+        "title": "지니언스 | AI 보안 수요로 이익 급증, 재고의 매출 전환이 관건",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQalNvdEV2WF9OMGNnckNKVVVoaGJleTQ0WUdEQ0I4aW11QTZXelFzdFhUSmRONVNZcGdVVVlsbVdnQlQtV3ZCZlE4NFgzaUw4N2NhSzJKeHVlVWNhMUhIcEF4cUtWbWxWa0tIS2pnR0R0VFRTMl9rdjQteC1hRjJONUNvMTZjUzhw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "네이버 프리미엄콘텐츠",
+        "summary": ""
+      },
+      {
+        "title": "SKT, 노타와 'A.X K2' 경량화 모델 공개…첫 응답 시간 17.2% 단축",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwejRudzlUNkRsV2RxajV6QVZuNDdtMFBYNTJidkpWYXk1WXJIZ1phdFJuZGNfM3ZzQWdNUE5VZU5xeGJBQURveWRJUFdrQWJlOE1vYktJVHhId9IBVEFVX3lxTFA1bE5aZWhkanhHeGVKSmFFLXVrd3VKMUJpWHVjOUFpRTR2cTRWS1JCeG9JS1d1NjFUaGVYOTQyaXhBRnNMbUtCUDktSTRUOTA5a3h0Vg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "더팩트",
+        "summary": ""
+      },
+      {
+        "title": "네이버클라우드, 사이버작전사령부와 보안 AI 개발 협력",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNWUFQNUN6WWUxek9rRUUweHpVNVBzQ1M1R2N3Unh4c3A3VnR1c3pZTXdheVdIdDEwRzF1YUU5M0ZMbnN6MU96SUk0bHJtRDUxMGdoLWIwdFFrcFVZNkhWVXZzUDZZRm5zQmdUVGZlUm1tNzd3?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "글로벌뉴스통신GNA",
+        "summary": ""
+      }
+    ],
+    "산업동향": []
+  }
+}
