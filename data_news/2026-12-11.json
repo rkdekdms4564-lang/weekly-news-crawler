@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11 22:35",
+  "header": "[12월 11일(금) 주요 이슈]",
+  "category_order": [
+    "자사 및 계열사 이슈",
+    "정부/국회",
+    "경쟁사/해외이슈",
+    "산업동향"
+  ],
+  "categories": {
+    "자사 및 계열사 이슈": [
+      {
+        "title": "지분 그대로인데 연결 제외…카카오·TPG 갈등에 달라진 지배구조",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TRXBOQ3N1SkRGTk1XWlRQUG5udWhHN1ZFeG5HZ0liZm1fUGxLajQzQjZJdG0wak0yejM5Z0RubnpnaWVGRjlhSWZUTjNTVTR3MDlveTVGUzV2c2ViTlZ4SmtNRTQzUFFJ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "뉴스1",
+        "summary": ""
+      },
+      {
+        "title": "카카오엔터, 장애인 문화 접근성 확대 공로 잇단 표창",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNd1BONURGdkFvOVVZMW02UkpfME4xVE5KVmxRSmRnZnZXN3BqQkNCNkloZnVPRkNaOEUtYTdzcGlvUU9PZHBmUTBNYm1JS0ZrQklzNkhzRXpmeDIyZXBKWVg0NEJGQTFhMnViTlNnMWVIeksybjhQWXNMaHNtWGVMTg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "이데일리",
+        "summary": ""
+      },
+      {
+        "title": "2026 카카오 파트너스 커넥트, 23개 광고 파트너사와 9개 우수사 시상",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iekUxbUVIMnJRT3FEN011bUoyZzJObmE3Z01VWkZYNzg4VkQtV0hWekQxM1RaMjU4czNLVHFXTDZ2elczYVhGMWdPMlBIZHhzTWhrYjVFQlVFY1JvQmZNMTZaaW1DRzIxSmdzTlZNMVlOV28?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "스페셜타임스",
+        "summary": ""
+      }
+    ],
+    "정부/국회": [
+      {
+        "title": "[통신 풍향계] LGU+ '6G 서비스 시나리오 공모전' 2관왕-'플러스 위크' 운영·방미통위 '정보무결성 강화 국제 컨퍼런스' 개최·코바코 '한·중 광고 데이터 신뢰성 세미나'·ETRI '도약 프로그램'으로 중소기업 기술난제 해결",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1JRkFRcWNram9NaEJ3QlY4RzdSckdUVklBXzQtbzd4NDlsMXQtRzRjckx2Ui1YVGF0TVF5V29CSm5NZnRJRzZ5Rk54UXVqLW15dmt6bmhXS2JZN09laUUyV0tmbFMzNHhqWGJoUHowMNIBc0FVX3lxTE1xcEdvT3VMelVCS2FpbDJUZE1aRXJ4OFJ3ZkUtX3JqRElOcmh5ekN3NHdzbGVWSGVEX2FKQjROMV9nbm5tY0xQaDdpRGhaQ2gtZTlTWTlpWmkyZzc0WWdtN3UzZkxSaHpkUmpEQ1I3V3ZucEk?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "뉴스웍스",
+        "summary": ""
+      },
+      {
+        "title": "AI발 암호 위협 커지자…정부, 양자보안 전략 재점검 착수",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONTFmank1X3BiYmVIb3c5dkJLMkk0UzkyMDJRVHNOV1VqZ0x3aGhRc0twUUx1RVlvMG5vV2g5MktlbEtzMHlNc2hqdVh6VktBV3FpQVVDR2hMOHFsOGE4QVpNcUI2RzlsZ2k3Ui1Vdm14dmpjSGhxSjJ2RUlYaVQ3Wg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "이데일리",
+        "summary": ""
+      },
+      {
+        "title": "방미통위, AI 확산에 이용자 보호 제도 개선…동의의결제 검토",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EaVVFTXlLS2RFVEEtbzJhWDhxWFhqR3VURnk0ekl6Ui15QmtSNVg3UGh0Tk5EX3drTW1kOWVscDFmVWNCRmFlMDg3SUVHUmZfU1FvODZiUnlES2tnaGhDZmUzRzg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "서울경제TV",
+        "summary": ""
+      },
+      {
+        "title": "금감원, NHN클라우드 금융 고객사 점검…금융권 피해 확산 차단",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJNUhHcExNcWsxYVktSHcwV2FSa2I3WFV0NVVLaGFNM2tRVDVXdHk3aXFVYUJQR1V6RzBDUE9nSjhnekxoTlVCUHhhSWRJRWN5VHNhbkFRbGV6Q012Q0pv?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "MTN 머니투데이방송",
+        "summary": ""
+      },
+      {
+        "title": "개인정보위, '45만건 유출' 아이스크림미디어에 과징금 17억원",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJRnhUaTREZ0hyUTdKMFhWRFVxV1BKQjVFYVVBejFhNkYyWERPbFlWRGJDbFo1TUM2blQ4MnlOU0N1ZzNUdDhYSXRaTlpWUQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "전자신문",
+        "summary": ""
+      }
+    ],
+    "경쟁사/해외이슈": [
+      {
+        "title": "LG유플러스, 데이터센터 운영용량 국내 1위…네이버 앞질렀다",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0xUkVHXzY5TF9kQzVJYWJfU1ZXVXJocXpEOGdmT1FCU190clhXSFpPb1hnZTBEU1FqV3g4MjRna2hNamJCRkgtcm03c1RrQQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "www.dt.co.kr",
+        "summary": ""
+      },
+      {
+        "title": "네이버, 이르면 내주 AI에이전트 '버드' 출시…피클 대항마 될까",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LdWZObzlfRzEwYzVJRUxIZk1NdEZOTkdiTGhUQW1PLXJCYnpFQkxENTVaWjl5VkdvQllWYUR3a2FNTjVnam5GWDdvUS1CanRxV0ZCQUpudFZHMGvSAWBBVV95cUxPd2VBZnBLQjNfZVRMUG5hSnVFa3pCNzBWVXRocUwzY2g0VFpOcG5uSXZxN01IRFhiX2d0dGhMajVJdlpoSFFneFEwVjk5enNweVNxOURpWFhNelNsQ0RMVXY?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "연합뉴스",
+        "summary": ""
+      },
+      {
+        "title": "NHN클라우드 해킹 여파 인크로스까지… SKT ‘티딜’ 고객 정보 유출",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdG83V2FPYnQ4ckRqX0E4RUhqRXdXeGNtNjNPZTlEY3hlTzYwRFdzamxJdG0tMGs0MHBIWmlyaDVhYVZFR3Z2MTZIVmxJVmFTR0JTSTAwdF9BX3VXekFzMXJ2VmJIWjZXcVYtcXFEQ2tFTzdDbVJZQ0dtWGtMLXczR3JLb2VMVVRaZWtaaVpoRjJsZEVmRXfSAZYBQVVfeXFMTnRvN1dhT2J0OHJEal9BOEVIakV3V3hjbTYzT2U5RGN4ZU82MERXc2psSXRtLTBrNDBwSFppcmg1YWFWRUd2djE2SFZsSVZhU0dCU0kwMHRfQV91V3pBczFydlZiSFo2V3FWLXFxRENrRU83Q21SWUNHbVhrTC13M0dyS29lTFVUWmVrWmlaaEYybGRFZkV3?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "Chosunbiz",
+        "summary": ""
+      },
+      {
+        "title": "엔비디아 10-Q 제출, 숫자는 그대로인데 조사 기관은 셋… 내부통제 취약점이 투자자에게 뜻하는 것",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0dkejRKeFdQZ1Z1ZDhkX19QU1JMTUwzem9DRVhUamdCdVB4SGNpd09ZRUloYWpzY1NBa3QzOTMxMVpKbGoxREhYV1ZSOHdXLUhhUk1kRGtmZTkzMnFpN1VhQjg1ZE5oQk1RbHV0YmlQQmZCWUhLc3JTU2tsZ3VUcktmcTNpMXZ1aTVJX281eDJiNDhY?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "네이버 프리미엄콘텐츠",
+        "summary": ""
+      },
+      {
+        "title": "사작사, 네이버클라우드와 보안 AI 파운데이션 모델 개발",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkN1JaTVpjdGFyVFhLRUxyNkpyUnFpQmNqbER1LWloLWE4d3NJTjM0UGJDYi1JX2lsd3lqTU5TcEExV1lIUXVvMTUtMWQ0ZmN4NW9VQlR1WEhwWmRnd3hrZkl0YTZOUVU?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "뉴스1",
+        "summary": ""
+      }
+    ],
+    "산업동향": []
+  }
+}
