@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18 12:58",
+  "header": "[12월 18일(금) 주요 이슈]",
+  "category_order": [
+    "자사 및 계열사 이슈",
+    "정부/국회",
+    "경쟁사/해외이슈",
+    "산업동향"
+  ],
+  "categories": {
+    "자사 및 계열사 이슈": [
+      {
+        "title": "5000여명 개인정보 유출된 카카오워크… 본사 이관 잠정 연기",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zQ0ZQZDcyNnp3YnlzNVNvU3BNaHIxT0dlNmpuNGhjNzlIandEal9ZQ1JhYkIyLW45dVNTMnVZSkRSV1RZdU9HTGM2cVhDZjNUcGd1Mm5qVk91Mnp6TEFsTTNsdXBzSkdZR0lFZDFZSmjSAXRBVV95cUxOam91X19HTG53YUFaM05Ud1dabHl5VF9QRC1HVkFhaXhEUWRVUG43cVZZSl9uUm43SVR6ZkNIcGJMTWJabTdEVzdGU19CSWJNMktDMVlRdnFkbjEybzF2eVhDRm1FLUdJa2ZnWmQyS2pqS3J0WQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "IT조선",
+        "summary": ""
+      },
+      {
+        "title": "카카오뱅크, 241억원에 마스턴캐피탈 인수…‘카뱅캐피탈’ 출범 초읽기",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KdmNLUFhKTmNxYkptMnB0dFdIUk5xLVpac3J3U0tyRmNKcUx6V1hNTlR3QWlHbVVFMWtfQi1icm93LW5rZW8yTTJRakV6aUcydXhOV2RBYkwzaHZ5REhCSkZaZ2M1R010QUVFRdIBcEFVX3lxTE02UlVCWE9JaGRuWk8yZTJPOF9rbE9LdndHZndQNzZjelAyV2ZtTFVyVEZKOXZVSG5idHB2SnFual9VdkVqVXpPbUNoM3lrZG5mcTh5LTJaZUVFTWM3T1BrWTE2ZFNoWE9VaDdxcWZQclQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "글로벌경제신문",
+        "summary": ""
+      },
+      {
+        "title": "카카오 노조, 인적분할 결정한 이사회에 면담 요청···기관 접촉도 확대",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ia2NPVDBxc3ZBVWhNNmVSZGtOV2JZM0hwMnhvZlNUV0toUFZYYUU0cTBsRGZITEhnQnJ4cDVXc093dHNoQ3NCSlNLVnVseGZqRFZVNmU5TVdlQkREeEkyVGc5N0V1ZFdRM19GbFM0NENaQdIBdkFVX3lxTFBPdVRDOU5uOWFVYzNQVElnS1Jna2NFNkVZTVhRN3haVlh5WjU3ZTJlUDctY1JvdGEtb3VBc1R0YWozb19KajJlWldqUG9PTWl4TmxBZGVfMmtOQlRmS0dOVF8zaWZvTm8wYnk2QXlKWGYyMDJDOWc?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "시사저널e",
+        "summary": ""
+      }
+    ],
+    "정부/국회": [
+      {
+        "title": "[현장영상] 교육청까지 AI 보안관제 확대…교사정보 45만 건 유출 뒤 나온 정부 대책",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85dWE1azg3bDJTUlhCcnc2X3FXVVJoRGJxNUxid2hVdzVfcFlsaEhQYVNDUjRuYWdkWG5zWXhnQkIyMVYxTWJ0bGh3b0xMZ1MyUldzVnkzWjk1cGJCX0VXaQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "전북미래교육신문",
+        "summary": ""
+      },
+      {
+        "title": "정부, AI 방어체계 구축…해킹 증거 숨기면 `매출 최대 3%` 과징금",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ULTVreTZHcldlWnNXSDB2NE1ZUW8xWnljZW9BZS1RUXFrdmg0VnVhbjVZMFpfQ3Q3ZGJVTkh4ZWNFSEpUd2NRbW1qUWRRMkZPTXVFT3M0eG8wY0RoUG9ic1hB?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "디지털데일리",
+        "summary": ""
+      },
+      {
+        "title": "금융위, AI 해킹 비상에 5대 은행 소집'해킹 사고 대책 논의'",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE12bXdQWGI1THNsXzMxRUZ4ZzRmR2ZnOHg3OE1TMkFjZnJrYXlRbFpXci03Y25tNTduOXNHc2dpNHJDVVhCcHVqOVZYU01Ick9ULUY0elRQOGtsMHdqWEE4TkZJNnh1X3dLWWtnNUJn?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "세이프머니",
+        "summary": ""
+      },
+      {
+        "title": "과기정통부와 구글, \"보이스피싱 방지에 힘 모아\" : '강화된 보안 프로그램' 출시를 위한 업무협약 체결",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QaGg1SHVKdi0xcTdYNnRVZDR3YUFKRHEzZ2oxTnZISEhuQjNwSWlaYVNFT0VPX21kUWJkcHhSRUxZR3ZzVkRsOVVSeGtPTHRWTUF2dkJmY3JIOWVCWE5MQTBSZUh5S190Y0pWYmZsWGZWZGFIQjFvSlBlTQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "서울Pn",
+        "summary": ""
+      },
+      {
+        "title": "[시큐리티 포커스] SK쉴더스 '5대 보안 인사이트'·윈스테크넷 '앤트로픽 CVP 심사 통과'·개보위 '개인정보 기술포럼 성과보고'·오픈AI '코리아 사이버 액션 플랜 2.0'",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VWXVJSktPQVpkLXNnZFVwZEFkbzRLTUN1OTJleDBxbzJ1aUxXLVJWaGpuMGlYQldKRV83NFhwLU9WVmJraEU5alVWMmdjRTZGYW5YRnNWZmFUcUhkMlBtMmx6WXRzSzMyU1NmOUwxNA?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "뉴스웍스",
+        "summary": ""
+      }
+    ],
+    "경쟁사/해외이슈": [
+      {
+        "title": "'해외 은행도 눈독 들였는데'…네이버 AI 팩토리 10조 대출, 국내서 다 채운다",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBdlFLYmM3bXZIdWdsZzVJZUdfWUd4SDhmWjY3WDVka1NQVk9XTTNxUkwtb3BFeFNsZWRnRkZLam5UMTRQX1lWVEZuWUp1VVlMSlJScFp2NVBnYTFNQkNNVTlUU3ptb1hoclR5cVBFcjhQMkNfQVNTVEk3Yml0T1E?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "네이버 프리미엄콘텐츠",
+        "summary": ""
+      },
+      {
+        "title": "[진단] 네이버 에이전트 ‘버드’ 공개… 규제 족쇄찬 ‘토종 AI’ 구글·메타 상대될까",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNLUI1d0R5TVZIb1pQRUFoa29XckJRazdfWGx5V3dTM0Ryc19sY2liUFZ3QnA4Yzhrd3pwdzJEMzdFNkdneHN3ZFFZOHFBLUxQcy1JTWtMSllxNTZBUjR3WE9NUjIweXlQSDVoTkl3?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "이코노미톡뉴스",
+        "summary": ""
+      },
+      {
+        "title": "KT스튜디오지니, 구글과 AI 영상 제작 협력",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YbFBEbTFTcjRnRXNpdU1YZGFLcnpzSlNXQTZPSFhPaVozSEVpZ2lsX09pci1xVk9Jd1BFM3NURlJpZ3FRcGJsQkdMdkNtZw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "전자신문",
+        "summary": ""
+      },
+      {
+        "title": "부모 동의 없이 AI 적용…구글 역대 최대 제재금",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKOGpaQjN2d0pFbm1fQUNlaURScHFKNk1Uem5JRTlKUUdoZkZ6RlZRTXFCOExTZ0VhZ2paTEF1WDJMX2JJMEpYNmh3bThjV1BtUmhPTFVBNk4tZUtiX2hIdlUzd1pMdUxYZTU0?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "애드뉴스인천",
+        "summary": ""
+      },
+      {
+        "title": "[AI 고속도로] MS·네비우스, 데이터센터 소송 휘말려…지역사회 반발 확산",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzZEtFYVByQVJtbWliRXJFY2c5UUlTcF9qWGl0aHdvOTBxdjBVdjVvZHQtclV0bjI2cG1oU1AwMmJEQkxNRlBneDg0V1ZHamtWVXhEZGF3?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "지디넷코리아",
+        "summary": ""
+      }
+    ],
+    "산업동향": []
+  }
+}
