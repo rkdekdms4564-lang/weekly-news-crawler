@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 13:26",
+  "header": "[12월 25일(금) 주요 이슈]",
+  "category_order": [
+    "자사 및 계열사 이슈",
+    "정부/국회",
+    "경쟁사/해외이슈",
+    "산업동향"
+  ],
+  "categories": {
+    "자사 및 계열사 이슈": [
+      {
+        "title": "KB국민·카카오뱅크·토스뱅크 \"스테이블코인 발행사 지분 15% 한도 풀어달라\"",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14TmxvZ011SVdZZlZfZG0tN1lNRkJFMk5mMzc0T0RXV3RwWjV5TW05SXBKdDc0V0ZYMmVjMlBPYUoxcm45ajBuY0JrMGFSWUZvNlBsdXpINDNWaGJ2WG85THNzejhDbEk?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "제민일보",
+        "summary": ""
+      },
+      {
+        "title": "카카오, 공공혁신 어워즈 첫 개최…공공기관 우수사례 30곳 선정",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1MHlZdjBLWE02WTF1SlI0OG9ua3VsbkljaWYxZE9VRzE4S2lfUkRGek5pM0FCazVwVHdZQXVPQmZyemZqdkVBdVFLZVU4Xzc1b0E?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "매일경제 마켓",
+        "summary": ""
+      },
+      {
+        "title": "정신아 카카오 대표, 카카오엔터 다시 쪼갠다...핵심 사업도 재정비",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0VXdJd29BTU5WUlZGdmFMODZOZTVQWkcwUU9meFZ5cWRFVktxcDFwc0p0ZDNkVzBpQ0VlX3loVXNaOGhBUXVzM3ROQ3J1VF9HTzZfOFk2X3RhODVkSHdWdEQ5UVN2YjA0V080dzQ0anY3djTSAXdBVV95cUxOOFNSb2RFbFI0dGZWNXZFZkxtNF83Y2tfODYxeWJSUWdrUHRjSWMyTDV1T013NlpVYW9KNjlkNVBUMF81ZU1wYUcxYjNSbm41bERHTFpHZ0N0QkNlR3NzcldDY28wZ2d6a2tnYndPMkotTnptNDFFRQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "인사이트코리아",
+        "summary": ""
+      }
+    ],
+    "정부/국회": [
+      {
+        "title": "과기정통부, SK브로드밴드 분할 조건부 인가…AI 인프라 전문기업 ‘SK호라이즌’ 출범",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12elhtUUNGWEVoZ2Z3UTR1RGZldXJiRlZCVUhfbGx0TE03bUlJM0JvZ1FEdGowb3VVSEhBdndVYjhaZmZCVi02SEpiMkF3aWxPbnl3MkR4bkRSdHdpOHJkVjBqaVJNUXp2?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "테크월드",
+        "summary": ""
+      },
+      {
+        "title": "정부, AI 시대 지식재산 경쟁력 강화…학습데이터 이용·권리 귀속 기준 마련",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OQWZLejEzd2FPaEV4MkQwbFJuMGFvaVlGQU1wQkhGbzJsb050NHZyRTE2dWJBd2VxY0RDdjlMVV9CRVdmMTVwclNqVzZ6VW1uMlh1bUZNMDNaRUZ6TkdmT3dCcUlZUlpPeENuLXU4bUhiSEIy?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "대한경제",
+        "summary": ""
+      },
+      {
+        "title": "공정위, 쿠팡 자료 미제출 등 조사방해` 제재 착수",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WN2dDZEhxdVFDRTdTVVV1bkh5cDhRdHg4eDBxdEo1Y0xtejd0eVBkVUV1eUJwbGVUTGR3akVvVENYbkU1V1ZFWHhrd1RrRzFnUk9TWDJjSnpfdW5IRHlBQVNidGczRm0teWlKakdtajhvVVI2?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "부산일보",
+        "summary": ""
+      },
+      {
+        "title": "정부, 내년 스테이블코인 제도 정비⋯외환법ㆍ특금법 개정 추진",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYd09MNU5hZnZTbnZYNUhZTkJyMTNmRmpkbFJZZzZMZnlnOS0zNzV0dGtQTnpwRElWcWFhUmdVYjhhMzdnNDlfQnEwVjYzZXV2U2Nnaw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "이투데이",
+        "summary": ""
+      },
+      {
+        "title": "미 재무부, 스테이블코인 주 정부 감독 규정 확정",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4Tk1FUzZ6dzg1aDdENTktMjA5dFRKa0lIeUJ0ZnhMckI2OVh4UTVKNm0tNWJ3UEJJMTh2LW1JczJxS3FvSkdHd1pEdk1EZlk2SkwzcmZKQjI5RTFWckdSUTJMMXUyVHZfTlNMeTVZcw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "TradingView",
+        "summary": ""
+      }
+    ],
+    "경쟁사/해외이슈": [
+      {
+        "title": "AI 팩토리·국방 AX 힘주는 네이버클라우드",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4telAybXptSDJFQndWT1RYN0VhY0ZDNXpxLVJFQ25CNzM3b29hNlNsSl9PNWlwRk40S1dNLWxVY1BYc0Y4UGxYSUE4Zy1yQQ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "매일경제",
+        "summary": ""
+      },
+      {
+        "title": "엔비디아, 中 수출규제에 신용등급 강등까지…삼전닉스 영향은 : 네이버 블로그",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOek5oU1lqUkhTSFkyakVUdUVTN2J6Mno4ZHdlQmZNb0RZMXdHcEt4RlhEcndHZWJPVDdXMTlSZXM2STBWNW5CZGZkc2RwUTVCX19Tb0YzX0pHdTc4akZfY1FkSjVxVm92TUpINVlKeUVfb0ZMQjg5djA1SnVINERQY1dia19JMHFRamNNc0NIdw?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "Naver Blog",
+        "summary": ""
+      },
+      {
+        "title": "네이버 AI비서 '버드', 구글 앱마켓 생산성 1위…출시 일주일만",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XdXlKOG4tR3pNOEFwdGlzQmxhYV9NTnVKSGpjOFd6ZGFDc1Exa2wza0lBQWFXM1I4c01HVjZtNWljSUEyaWJqbG1xWU5xVW1oeHRjX0JWcUpHWEHSAWBBVV95cUxQdml6dDg5amFYdU41UWRtelRWY2FfRy1GTEdBMDdnSElVMi1wYnFaOE1jX2wzQUluYXJyZmxLT0VVbF9rWmFDUmVkQlNkZWFfX3kwbkhOQ0R2eDVha3dBMkM?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "연합뉴스",
+        "summary": ""
+      },
+      {
+        "title": "인터넷가입 추천 기준은 무엇일까… 기가요, SK·KT·LG 요금과 사은품 비교를 통한 통신상품 선택 방법 공개",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ib1ROQU5wMXpLOXcwd0xwczgtVktST2IwN1MwRkRIMHZGWmd5LUZxN3QyMF9IakhGTjFLRHE3MjlvUXFRaVdCTmR3?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "한국공공정책신문",
+        "summary": ""
+      },
+      {
+        "title": "메타 스마트안경 규제, 한국·영국·독일까지 번졌다…녹화 표시등 의무화 법안도 나와",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wYndQYk5LUEt4bDJpRGVGUW5vdnlaV2RPdklBTHpRbWViMk8xWkp0S1A0Yjd2M3JSQ0I0cDNrRUVDbmhwazFySjA4RHYtNTFqMUpIaWFB?oc=5&hl=ko&gl=KR&ceid=KR%3Ako",
+        "source": "위키트리",
+        "summary": ""
+      }
+    ],
+    "산업동향": []
+  }
+}
