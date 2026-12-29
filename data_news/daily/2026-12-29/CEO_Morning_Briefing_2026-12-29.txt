@@ -1,0 +1,71 @@
+[12월 29일(화) 주요 이슈]
+
+☑️ 자사 및 계열사 이슈
+
+1️⃣ 네이버·카카오 AI 에이전트, 이용자 승인·개인정보 통제 강화
+https://news.google.com/rss/articles/CBMiT0FVX3lxTFBZcG5CMlZIN1hfc3M4WGVIdFZvVU5BdExwb2hzV2hUX2x6M3Nodll4d3RZYXdmNzlQUVFBSlVZdEN4OGNkS2tDaTNqWGdvUUk?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(아이보스)
+
+
+2️⃣ 카카오게임즈, 최대주주 변경 반년…새해 실적 반등 기대감
+https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5QV9wZ05RVDJNWUpxWmdTdGdyMFkxRGZ3T3d5ZVhFdEZwYi16dHktbm5nWnlEcDZMQ2VHcTlYTDBjdFlYTlFpY3hjTC1xUC1HcEl0UnR3?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(지디넷코리아)
+
+
+3️⃣ [게임스토커] ‘흑자전환 기대감’ 카카오게임즈↑, ‘조정 장기화’ 썸에이지↓
+https://news.google.com/rss/articles/CBMibEFVX3lxTE9lTHZPUU5xR0F5TzJXamFNRVN6eUV4T2Q4RWVvVXZ6RkNGMDFNc2txeEhkRXpZajh4OG5vZUdTU1Q2amRhZV9aV05LbENaS0JNc0VBWFdHY3BDd0k5OUd6STBmTk9keVNhT1NIaA?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(경향게임스)
+
+
+☑️ 정부/국회
+
+1️⃣ 주병기 "온플법 제정, 공정위·국회 모두의 소명…네이버·두나무 합병은 30일 전 결론 및 발표"
+https://news.google.com/rss/articles/CBMid0FVX3lxTFBId3M4Rl9iamZVS2RFVnR2SkRqTEVpRVB1bzEtVWRMSWluRDVRMUIxMFZFNnlzWW1MWUR1Y1NSSW9MYWJScERyUlJNankwR1p1ejV1VG1EeXVUSG1iWURRdFhFUnN6bk1fT0NiUFBPV3Q3ekR2REpJ?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(아시아경제)
+
+
+2️⃣ [2026 결산] 구글 ‘앱마켓 독점’에 철퇴 … 공정위, 역대급 제재 ④
+https://news.google.com/rss/articles/CBMibEFVX3lxTE9YNlp0QVNwRF9GSks4NnVsckpUenZNYm10ZWhEallOeWg5SDY1bjkwWHE4bk50Y1pHNEpXVGg4RkdDYm1JTXZWdl9qS2dnaGRSdTVyT1I1OFRvalJqV1RESEE0UkVVTlRlWFY1Rg?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(경향게임스)
+
+
+3️⃣ 주병기 공정위원장 “쿠팡 차별 없다...과징금 선진국 수준으로 강화”
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42WjZLZFdNX2Vpc0o5amFpcHZKbWxnZ0ZWWThvVHdPOEwxNGFZam50T0oza3dqNTdfY01wNzNLUjVjTDJwSkFGSjVIQklob3RnTEw5M05KX25STS0xYThFUDZVTFVNcE0?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(M이코노미뉴스)
+
+
+4️⃣ 공정위, 가상자산 시장 유동성공급자 제도 도입 추진…"상장빔·거래소 격차 완화"
+https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NS0NwZjVYckZPV0MwUFhyRExvU0hNaVlwVGp5Z21TR0FiUHpGNmRicl9ET19vS1lsZFdEdkI2ckF4WG5MVHRrSHAzUU9UNzhX?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(블루밍비트)
+
+
+5️⃣ 금융위, 금융권 블록체인 망분리 규제 완화 추진…스테이블코인 제외
+https://news.google.com/rss/articles/CBMiUEFVX3lxTE5RYldUY1pxWUJLX0tsRFpVaFIwYm4tRERRbHdVMzB5bVdKZkpWT2NtX1dhV1lta1VKMEc0Ukx5WFNpZWxMWDMyNGNIZ2x6RkJy?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(블루밍비트)
+
+
+☑️ 경쟁사/해외이슈
+
+1️⃣ 엔비디아 택한 '촉각'에 베팅…네이버 D2SF, AI 2곳 투자
+https://news.google.com/rss/articles/CBMidEFVX3lxTE5abndnY0JZNXhVdTFFaWtWR1lQcm9qeHA0b01xUVpwTXZNSGUweGxCQkZIZzV6NlUtZlllS0FpbWh6cno4ZWY3ZEVwdHdvOFJiLTZfV0U2RlhXR2RubkNuZjVCcWx5YmFYcmpfUnJaQ3h2Rm45?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(파이낸셜포스트)
+
+
+2️⃣ ‘AI 공룡’ 앤트로픽이 비트코인을 연구했다고?
+https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vS2hOLWcxX192ZU5hNlhlNjIxQTlkbVcwRENBWkFMUi1USmMxZDRIQXo1clQzc29Fb3VPVERER1lNMUJtQjQ3SWMtNTRYNU1vUFE?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(네이버페이 머니스토리)
+
+
+3️⃣ [통신업계 11월 동향] LGU+, 차세대 통신 기술 경쟁력 강화···보안 생태계 구축 속도
+https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SX3E2SnNXdTNHQml6a2pnVXFrTWRyWTF4WUpmVnhZWmVZanJGY0l4aWo2RmpoM2UzZVRjUHZUSEV2U2VWOWNwVTNueWtmbklGVURQOFNMbkMzLUhpWnB4TE9HUWZNalE?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(여성소비자신문)
+
+
+4️⃣ 쿠팡 4,236억 원·메타 2억 5,100만 유로…개인정보 유출 과징금의 기준은
+https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KZUVJZzNEczZXWWZqd2w4ekhkQUNaaDgyLUh5b1ZqajhOVW9WMEZZUnI1NnlTRGRzQzByVUhGYThrcEY0am5wQ1BB?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(얼리어답터뉴스)
+
+
+5️⃣ 구글의 데이터센터 추가 투자..속내는 AI 음성 서비스(?)
+https://news.google.com/rss/articles/CBMidkFVX3lxTFAwNU9sTktPSlhCSU5CN1l0bkpMbU1rbWFycWhfN21XM2V3WDlqT2d6UldIcF9xdWxON3d5bVZTZFhyWFBOWFhNRktBQURMek9TaWs1UmxOV013SUNNU0p6a3QweHpYa0hlWWxNS2FyYVVvR09NSXc?oc=5&hl=ko&gl=KR&ceid=KR%3Ako
+(데일리카)
